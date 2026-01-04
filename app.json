@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "RT Manager",
+    "slug": "rt-manager",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.rtmanager.app"
+    },
+    "android": {
+      "package": "com.rtmanager.app",
+      "permissions": [
+        "android.permission.INTERNET"
+      ]
+    },
+    "extra": {
+      "eas": {
+        "projectId": "371294b8-f41a-42f3-8027-5b722c17e8df"
+      }
+    }
+  }
+}
